@@ -1,6 +1,6 @@
 # Attention is all you in ClashRoyale need
 
-[下载 Entity v2 权重和环境接口](https://github.com/Superbaaaaber/Attention-is-all-you-in-ClashRoyale-need/releases/tag/entity-v2-106780410) · [旧版训练记录与用法](#旧版-cr-rl-训练记录)
+[English](README.en.md) · [下载 Entity v2 权重和环境接口](https://github.com/Superbaaaaber/Attention-is-all-you-in-ClashRoyale-need/releases/tag/entity-v2-106780410) · [旧版训练记录与用法](#旧版-cr-rl-训练记录)
 
 旧版（下方保留记录的 10 月版本）在结构上一直比较割裂：主干由两条分支拼成，一路用 CNN 扫描 32×18 的战场网格，另一路用 Transformer 处理单位列表，各自编码后再在融合层合并送入 LSTM。但在实际对局中，决定出牌和落点的核心是场上单位、手牌、技能与对手出牌历史之间的交互。拆成两路后，模型需要先将网格和实体分别压缩，再在融合阶段重新对齐「这是谁、在哪里、正在与谁交战」，既别扭也损耗表示能力。
 
