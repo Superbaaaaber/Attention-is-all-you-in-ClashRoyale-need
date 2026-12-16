@@ -218,6 +218,8 @@ x, y = col * 1000 + 500, row * 1000 + 500    # 引擎坐标：1 格 = 1000
 
 Python 3.10+、PyTorch 2.x（CUDA）、`requirements.txt` / `requirements-linux.txt`。
 
+作者os:Contributers 应该增加GPT6.3Astra 和Fable5.2 强化学习代码都是他们俩写的
+
 
 ## 许可证
 
