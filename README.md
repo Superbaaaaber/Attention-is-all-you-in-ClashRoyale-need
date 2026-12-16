@@ -4,6 +4,12 @@
 
 [下载 Entity v2 权重和环境接口](https://github.com/Superbaaaaber/Attention-is-all-you-in-ClashRoyale-need/releases/tag/entity-v2-106780410) · [旧版训练记录与用法](#旧版-cr-rl-训练记录)
 
+## 作者观察
+
+说实话，Entity v2 的进步让我震惊。开发过程中看它打对局，我最意外的是：它更会读局，局面变了也更能及时调整，换一种卡组或站位时也更能举一反三。以我的对局观察，它只用了旧模型约 **38% 的参数**（略多于三分之一），整体表现却已经明显超过旧版 CNN + Transformer。我觉得这套架构的潜力很大，这才刚开始。
+
+这是作者的定性观察，不是下面那组同架构对照的统计结论。
+
 ## 新架构改了什么
 
 | | 旧版 CNN + Transformer | Entity v2 |
